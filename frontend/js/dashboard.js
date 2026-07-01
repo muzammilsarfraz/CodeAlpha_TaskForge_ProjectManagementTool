@@ -79,21 +79,7 @@ function closeModal() {
 
 }
 
-function showToast(message, type = "success") {
 
-    const toast = document.getElementById("toast");
-
-    toast.innerText = message;
-
-    toast.className = `toast ${type} show`;
-
-    setTimeout(() => {
-
-        toast.classList.remove("show");
-
-    }, 3000);
-
-}
 
 function animateCounter(id, endValue){
 
